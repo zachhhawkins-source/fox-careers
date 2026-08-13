@@ -1,0 +1,20 @@
+<!-- Google Calendar Inline Scheduling Component -->
+<link href="https://calendar.google.com/calendar/scheduling-button-script/resources/css/calendarbutton.min.css" rel="stylesheet">
+<script src="https://calendar.google.com/calendar/scheduling-button-script/resources/js/calendarbutton.min.js" async></script>
+
+<script>
+(function() {
+  window.addEventListener('load', function() {
+    calendar.schedulingButton.load({
+      url: 'https://calendar.app.google/EK4sT2jfHcvLCphy8',
+      color: '#0a84ff',
+      label: 'Select Your Time',
+      target: document.getElementById('calendar-inline-target'),
+    });
+  });
+})();
+</script>
+
+<div class="apply-card" id="apply">
+  <div id="calendar-inline-target"></div>
+</div>
